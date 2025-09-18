@@ -1,7 +1,7 @@
 import { PageHeader } from "@/components/page-header";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Droplets, Lungs, Calendar, Download, ArrowRight } from "lucide-react";
+import { Droplets, HandHeart, Calendar, Download, ArrowRight } from "lucide-react";
 import { donationHistory } from "@/lib/placeholder-data";
 import { Table, TableBody, TableCell, TableRow } from "@/components/ui/table";
 import Link from "next/link";
@@ -32,7 +32,7 @@ export default function DonorDashboard() {
         <Card className="flex flex-col justify-between hover:shadow-lg transition-shadow">
           <CardHeader>
             <div className="flex items-center gap-4">
-                <Lungs className="size-8 text-accent-foreground" />
+                <HandHeart className="size-8 text-accent-foreground" />
                 <CardTitle className="font-headline text-2xl">Register as Organ Donor</CardTitle>
             </div>
           </CardHeader>
