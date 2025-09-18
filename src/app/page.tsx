@@ -34,8 +34,12 @@ export default function Home() {
           <span className="sr-only">Lifeline Link</span>
         </Link>
         <nav className="ml-auto flex gap-4 sm:gap-6">
-          <Button variant="outline">Login</Button>
-          <Button>Register</Button>
+          <Button variant="outline" asChild>
+            <Link href="/login">Login</Link>
+          </Button>
+          <Button asChild>
+            <Link href="/register">Register</Link>
+          </Button>
         </nav>
       </header>
       <main className="flex-1">
