@@ -6,10 +6,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Label } from "@/components/ui/label";
-import { Input } from "@/components/ui/input";
 import { HeartHandshake } from "lucide-react";
+import { RegisterForm } from "./components/register-form";
 
 export default function RegisterPage() {
   return (
@@ -21,23 +19,15 @@ export default function RegisterPage() {
         </Link>
       </header>
       <main className="flex-1 flex items-center justify-center p-6">
-        <Card className="w-full max-w-sm">
+        <Card className="w-full max-w-md">
           <CardHeader>
             <CardTitle className="text-2xl font-headline">Register</CardTitle>
             <CardDescription>
               Create an account to start your journey with Lifeline Link.
             </CardDescription>
           </CardHeader>
-          <CardContent className="grid gap-4">
-            <div className="grid gap-2">
-              <Label htmlFor="email">Email</Label>
-              <Input id="email" type="email" placeholder="m@example.com" required />
-            </div>
-            <div className="grid gap-2">
-              <Label htmlFor="password">Password</Label>
-              <Input id="password" type="password" required />
-            </div>
-             <Button className="w-full">Create Account</Button>
+          <CardContent>
+            <RegisterForm />
              <div className="mt-4 text-center text-sm">
                 Already have an account?{" "}
                 <Link href="/login" className="underline">
