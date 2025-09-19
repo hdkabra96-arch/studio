@@ -1,3 +1,4 @@
+
 export const adminStats = [
   { name: "Total Users", value: "1", change: "+15.2%", changeType: "positive", href: "/admin/users" },
   { name: "Active Donations", value: "1", change: "+8.1%", changeType: "positive", href: "/admin" },
@@ -50,4 +51,17 @@ export const nearbyLocations = [
     { id: "LOC001", name: "City General Hospital", type: "Hospital", distance: "2.5 miles", services: ["Blood", "Organ"] },
     { id: "LOC002", name: "Red Cross Donation Camp", type: "Camp", distance: "3.1 miles", services: ["Blood"] },
     { id: "LOC003", name: "Community Health Center", type: "Hospital", distance: "5.8 miles", services: ["Blood"] },
+];
+
+export const dummyHospitals = [
+  { uid: 'hosp1', name: 'City General Hospital', email: 'contact@citygeneral.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1722300000, nanoseconds: 0 } },
+  { uid: 'hosp2', name: 'Mercy Medical Center', email: 'info@mercy.org', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1722213600, nanoseconds: 0 } },
+  { uid: 'hosp3', name: 'St. Jude\'s Hospital', email: 'support@stjude.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1722127200, nanoseconds: 0 } },
+  { uid: 'hosp4', name: 'Unity Health System', email: 'admin@unityhealth.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1722040800, nanoseconds: 0 } },
+  { uid: 'hosp5', name: 'Hopewell Clinic', email: 'reception@hopewell.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721954400, nanoseconds: 0 } },
+  { uid: 'hosp6', name: 'Riverside Regional', email: 'contact@riverside.org', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721868000, nanoseconds: 0 } },
+  { uid: 'hosp7', name: 'Northside Hospital', email: 'info@northside.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721781600, nanoseconds: 0 } },
+  { uid: 'hosp8', name: 'PinnacleHealth', email: 'contact@pinnacle.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721695200, nanoseconds: 0 } },
+  { uid: 'hosp9', name: 'Oakwood Medical', email: 'admin@oakwood.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721608800, nanoseconds: 0 } },
+  { uid: 'hosp10', name: 'Baystate Health', email: 'support@baystate.com', role: 'hospital', gender: 'n/a', createdAt: { seconds: 1721522400, nanoseconds: 0 } },
 ];
