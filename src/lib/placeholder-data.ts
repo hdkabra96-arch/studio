@@ -1,8 +1,8 @@
 export const adminStats = [
-  { name: "Total Users", value: "1,254", change: "+15.2%", changeType: "positive" },
-  { name: "Active Donations", value: "342", change: "+8.1%", changeType: "positive" },
-  { name: "Hospitals Registered", value: "89", change: "+3", changeType: "positive" },
-  { name: "Pending Verifications", value: "12", change: "-2", changeType: "negative" },
+  { name: "Total Users", value: "1", change: "+15.2%", changeType: "positive", href: "/admin/users" },
+  { name: "Active Donations", value: "1", change: "+8.1%", changeType: "positive", href: "/admin/analytics" },
+  { name: "Hospitals Registered", value: "1", change: "+3", changeType: "positive", href: "/admin/users" },
+  { name: "Pending Verifications", value: "1", change: "-2", changeType: "negative", href: "/admin/analytics" },
 ];
 
 export const hospitalStats = [

@@ -2,6 +2,7 @@
 
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, XAxis, YAxis, Tooltip } from "recharts";
 import { BarChart2, CheckCircle, Hospital, Users, Activity } from "lucide-react";
+import Link from "next/link";
 
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
@@ -33,14 +34,15 @@ export default function AdminDashboard() {
 
       <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4 mb-8">
         {adminStats.map((stat) => (
-          <StatCard
-            key={stat.name}
-            title={stat.name}
-            value={stat.value}
-            icon={iconMap[stat.name as keyof typeof iconMap]}
-            change={stat.change}
-            changeType={stat.changeType as "positive" | "negative"}
-          />
+          <Link href={stat.href || "#"} key={stat.name}>
+            <StatCard
+              title={stat.name}
+              value={stat.value}
+              icon={iconMap[stat.name as keyof typeof iconMap]}
+              change={stat.change}
+              changeType={stat.changeType as "positive" | "negative"}
+            />
+          </Link>
         ))}
       </div>
 
