@@ -28,7 +28,6 @@ const navItems = [
   { href: "/admin", icon: LayoutDashboard, label: "Dashboard" },
   { href: "/admin/health-check", icon: ClipboardCheck, label: "Health Check" },
   { href: "/admin/users", icon: Users, label: "Manage Users" },
-  { href: "/admin/analytics", icon: BarChart2, label: "Analytics" },
 ];
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
