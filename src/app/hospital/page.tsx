@@ -1,4 +1,4 @@
-import { Droplets, Lungs, UserCheck, BellRing, Check, X } from "lucide-react";
+import { Droplets, HeartPulse, UserCheck, BellRing, Check, X } from "lucide-react";
 import { PageHeader } from "@/components/page-header";
 import { StatCard } from "@/components/stat-card";
 import { hospitalStats, pendingRequests, recentMatches } from "@/lib/placeholder-data";
@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 
 const iconMap = {
   "Blood Units (A+)": <Droplets className="h-4 w-4 text-muted-foreground" />,
-  "Organs Needed": <Lungs className="h-4 w-4 text-muted-foreground" />,
+  "Organs Needed": <HeartPulse className="h-4 w-4 text-muted-foreground" />,
   "Active Donors Nearby": <UserCheck className="h-4 w-4 text-muted-foreground" />,
   "Pending Matches": <BellRing className="h-4 w-4 text-muted-foreground" />,
 };
